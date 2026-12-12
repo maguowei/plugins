@@ -1,5 +1,5 @@
 ---
-name: init
+name: go-init
 description: 不依赖 codego 脚手架，按 codego 基线初始化一个 AI Coding 友好的新 Go 项目（HTTP 服务或 CLI）：选型、目录布局、质量门禁与 agent 资产。用户要新建、初始化、起一个 Go 服务或 Go 命令行项目时使用。
 disable-model-invocation: true
 ---
@@ -25,7 +25,7 @@ disable-model-invocation: true
 
 ## 2. 预检
 
-- 目标目录（默认 `./<服务名>`）必须不存在或为空。已有文件时列出这些文件并停止；初始化只写空目录，往现有项目补齐基线是 `go-project:audit` 之后的事。
+- 目标目录（默认 `./<服务名>`）必须不存在或为空。已有文件时列出这些文件并停止；初始化只写空目录，往现有项目补齐基线是 `go-project:go-audit` 之后的事。
 - `go version` 不低于基线摘要写明的 Go 版本；版本不够时报告并停止。
 - 受限环境先导出 `GOCACHE=$TMPDIR/go-build-cache`、`GOMODCACHE=$TMPDIR/go-mod-cache`，后续所有 Go 与 Make 命令沿用。
 

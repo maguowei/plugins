@@ -11,9 +11,10 @@ Claude Code 插件市场：`.claude-plugin/marketplace.json` 登记 `plugins/<pl
 
 写 skill 时：
 
+- skill `name` 必须脱离插件前缀后仍自解释且不撞通用内置命令（兼容 `skills add` 扁平安装），如 `go-init`、`go-audit`、`agy-usage`，不用裸 `init`、`audit`、`usage`。
 - frontmatter `description` 先写做什么，再写「用户要……时使用」的触发场景。
 - 有外部副作用的 skill（推送、改写他人项目配置）设 `disable-model-invocation: true`，如 `git:push`、`agent-maintenance:sync-matt-pocock-skills`。
-- 多个 skill 共用的 reference 只存一份，其余用相对软链指向（如 `go-project/skills/audit/references`）。
+- 多个 skill 共用的 reference 只存一份，其余用相对软链指向（如 `go-project/skills/go-audit/references`）。
 
 提交 scope 用插件名，如 `feat(go-project): …`。
 

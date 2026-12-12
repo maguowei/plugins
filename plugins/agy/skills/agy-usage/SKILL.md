@@ -1,5 +1,5 @@
 ---
-name: usage
+name: agy-usage
 description: 只读统计本机 Antigravity CLI（agy）的历史 token 用量与缓存命中率，支持按日期、指定日期范围、按月、总量与按模型拆分；无参数默认展示最近 7 天每日明细与历史总量。用户要查询 agy 用量、token 消耗、缓存命中率、按天/按月/按日期区间统计 agy 使用情况时使用。
 ---
 

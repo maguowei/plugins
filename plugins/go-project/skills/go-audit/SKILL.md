@@ -1,5 +1,5 @@
 ---
-name: audit
+name: go-audit
 description: 按 codego 基线只读审计现有 Go 项目，输出分级改进建议：AI Coding 友好度、目录结构与命名、技术栈选型。用户要检查、评估、体检现有 Go 项目，或询问它离基线差多少时使用。
 ---
 

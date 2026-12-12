@@ -4,7 +4,7 @@ Antigravity CLI（`agy`）本地效率与统计 skill 集合，后续 `agy` 相�
 
 | Skill | 作用 |
 | --- | --- |
-| `agy:usage` | 只读统计本机 `agy` 历史 token 用量与缓存命中率，支持按日期、指定日期范围、按月、全量总览与按模型拆分；无参数默认展示最近 7 天每日明细与历史总量 |
+| `agy:agy-usage` | 只读统计本机 `agy` 历史 token 用量与缓存命中率，支持按日期、指定日期范围、按月、全量总览与按模型拆分；无参数默认展示最近 7 天每日明细与历史总量 |
 
 ## 安装
 
@@ -17,12 +17,12 @@ Antigravity CLI（`agy`）本地效率与统计 skill 集合，后续 `agy` 相�
 支持直接用自然语言触发（如「看看最近一周 agy 用量和缓存命中率」「统计 12 月 agy 用量」），也可显式调用：
 
 ```bash
-/agy:usage                      # 默认：最近 7 天每日明细 + 历史总量
-/agy:usage --date 2026-12-12    # 单日统计
-/agy:usage --from 2026-12-01 --to 2026-12-12  # 日期范围
-/agy:usage --monthly            # 按月汇总
-/agy:usage --month 2026-12      # 指定月份明细与合计
-/agy:usage --total --by-model   # 历史总量 + 按模型拆分
+/agy:agy-usage                      # 默认：最近 7 天每日明细 + 历史总量
+/agy:agy-usage --date 2026-12-12    # 单日统计
+/agy:agy-usage --from 2026-12-01 --to 2026-12-12  # 日期范围
+/agy:agy-usage --monthly            # 按月汇总
+/agy:agy-usage --month 2026-12      # 指定月份明细与合计
+/agy:agy-usage --total --by-model   # 历史总量 + 按模型拆分
 ```
 
 ## 数据口径
