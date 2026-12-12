@@ -7,6 +7,7 @@
 | [git](plugins/git/README.md) | git 工作流，可被其他 agent 和 workflow 调用 | `git:commit`、`git:push` |
 | [agent-maintenance](plugins/agent-maintenance/README.md) | 把项目侧 agent 配置同步到 mattpocock/skills 上游模板 | `agent-maintenance:sync-matt-pocock-skills` |
 | [go-project](plugins/go-project/README.md) | 不运行 codego 脚手架，按 codego 基线初始化和审计 Go 项目 | `go-project:init`、`go-project:audit` |
+| [code-optimize](plugins/code-optimize/README.md) | 代码与工程优化：把面向 agent 的非结构化文本收敛为可执行门禁并用盲法消融实证价值 | `code-optimize:rules-to-code` |
 
 各 skill 的行为与约束见对应插件 README。
 
@@ -19,6 +20,7 @@
 /plugin install git@maguowei-plugins
 /plugin install agent-maintenance@maguowei-plugins
 /plugin install go-project@maguowei-plugins
+/plugin install code-optimize@maguowei-plugins
 ```
 
 ### 作为 Skills 安装

@@ -1,0 +1,11 @@
+{
+  "name": "code-optimize",
+  "version": "0.1.0",
+  "description": "代码与工程优化 skill 集合：把面向 agent 的非结构化文本收敛为可执行代码、类型、lint 与测试，并用盲法消融验证剩余上下文价值",
+  "author": {
+    "name": "maguowei",
+    "email": "imaguowei@gmail.com"
+  },
+  "keywords": ["optimize", "refactor", "lint", "ablation", "agent-context"],
+  "license": "MIT"
+}
