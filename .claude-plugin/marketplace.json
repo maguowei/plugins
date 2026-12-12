@@ -5,8 +5,8 @@
     "email": "imaguowei@gmail.com"
   },
   "metadata": {
-    "description": "Claude Code 插件集合 - 提供 git 工作流、agent 配置维护、Go 项目初始化/审计与代码优化 skill",
-    "version": "1.3.0",
+    "description": "Claude Code 插件集合 - 提供 git 工作流、agent 配置维护、Go 项目初始化/审计、代码优化与 agy 用量统计 skill",
+    "version": "1.4.0",
     "pluginRoot": "./plugins"
   },
   "plugins": [
@@ -91,6 +91,27 @@
         "lint",
         "ablation",
         "agent-context"
+      ]
+    },
+    {
+      "name": "agy",
+      "source": "./plugins/agy",
+      "description": "Antigravity CLI (agy) 本地效率与统计 skill 集合：按日、日期范围、按月与全量统计 token 用量和缓存命中率",
+      "version": "0.1.0",
+      "author": {
+        "name": "maguowei",
+        "email": "imaguowei@gmail.com"
+      },
+      "homepage": "https://github.com/maguowei/plugins/tree/main/plugins/agy",
+      "repository": "https://github.com/maguowei/plugins",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "agy",
+        "antigravity",
+        "usage",
+        "tokens",
+        "cache"
       ]
     }
   ]

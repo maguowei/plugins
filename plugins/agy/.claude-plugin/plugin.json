@@ -1,0 +1,11 @@
+{
+  "name": "agy",
+  "version": "0.1.0",
+  "description": "Antigravity CLI (agy) 本地效率与统计 skill 集合：按日、日期范围、按月与全量统计 token 用量和缓存命中率",
+  "author": {
+    "name": "maguowei",
+    "email": "imaguowei@gmail.com"
+  },
+  "keywords": ["agy", "antigravity", "usage", "tokens", "cache"],
+  "license": "MIT"
+}

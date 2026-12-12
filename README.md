@@ -8,6 +8,7 @@
 | [agent-maintenance](plugins/agent-maintenance/README.md) | 把项目侧 agent 配置同步到 mattpocock/skills 上游模板 | `agent-maintenance:sync-matt-pocock-skills` |
 | [go-project](plugins/go-project/README.md) | 不运行 codego 脚手架，按 codego 基线初始化和审计 Go 项目 | `go-project:init`、`go-project:audit` |
 | [code-optimize](plugins/code-optimize/README.md) | 代码与工程优化：把面向 agent 的非结构化文本收敛为可执行门禁并用盲法消融实证价值 | `code-optimize:rules-to-code` |
+| [agy](plugins/agy/README.md) | Antigravity CLI（`agy`）本地效率与统计：按日、区间、按月与全量统计 token 用量和缓存命中率 | `agy:usage` |
 
 各 skill 的行为与约束见对应插件 README。
 
@@ -21,6 +22,7 @@
 /plugin install agent-maintenance@maguowei-plugins
 /plugin install go-project@maguowei-plugins
 /plugin install code-optimize@maguowei-plugins
+/plugin install agy@maguowei-plugins
 ```
 
 ### 作为 Skills 安装
