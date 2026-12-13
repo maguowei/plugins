@@ -1,6 +1,7 @@
 ---
 name: code-simplify
 description: 审查近期改动代码的复用性、简洁度、效率与抽象层级，并直接应用不改变行为的安全清理；只做质量打磨，不排查正确性 Bug。用户要精简或清理刚改的代码、提交前做代码质量自查、或执行类似 /simplify 的清理流程时使用。
+disable-model-invocation: true
 ---
 
 # 代码精简与质量清理

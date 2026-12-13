@@ -5,7 +5,7 @@
 | Skill | 作用 |
 | --- | --- |
 | `code-optimize:rules-to-code` | 审计仓库中面向智能体的非结构化文本，先以可执行代码、类型、lint 与测试替换可强制执行规则并精简文字，再通过盲法消融验证剩余文本是否值得占用上下文窗口；仅在用户显式调用时运行（`disable-model-invocation: true`） |
-| `code-optimize:code-simplify` | 审查近期改动代码的复用性、简洁度、效率与抽象层级（四维度并行，无子 agent 工具时自动降级单轮内联），直接应用不改变行为的安全清理；不排查正确性 Bug |
+| `code-optimize:code-simplify` | 审查近期改动代码的复用性、简洁度、效率与抽象层级（四维度并行，无子 agent 工具时自动降级单轮内联），直接应用不改变行为的安全清理；不排查正确性 Bug；仅在用户显式调用时运行（`disable-model-invocation: true`） |
 
 ## 安装
 
@@ -15,7 +15,7 @@
 
 ## 使用
 
-在目标仓库中调用：
+在目标仓库中显式调用：
 
 ```bash
 /code-optimize:rules-to-code
